@@ -31,6 +31,72 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+```
+# Program to demonstrate Hierarchical Inheritance
+
+class Details:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def getName(self):
+        return self.name
+
+    def getAge(self):
+        return self.age
+
+
+class Employee(Details):
+    def __init__(self, name, age, employee_id, department):
+        super().__init__(name, age)
+        self.employee_id = employee_id
+        self.department = department
+
+    def getEmployeeDetails(self):
+        print("Employee Details")
+        print("Name:", self.getName())
+        print("Age:", self.getAge())
+        print("Employee ID:", self.employee_id)
+        print("Department:", self.department)
+
+
+class Patient(Details):
+    def __init__(self, name, age, patient_id, disease):
+        super().__init__(name, age)
+        self.patient_id = patient_id
+        self.disease = disease
+
+    def getPatientDetails(self):
+        print("Patient Details")
+        print("Name:", self.getName())
+        print("Age:", self.getAge())
+        print("Patient ID:", self.patient_id)
+        print("Disease:", self.disease)
+
+
+# Input for the employee
+print("Enter employee details")
+e_name = input("Name: ")
+e_age = int(input("Age: "))
+e_id = input("Employee ID: ")
+e_dept = input("Department: ")
+
+# Input for the patient
+print("\nEnter patient details")
+p_name = input("Name: ")
+p_age = int(input("Age: "))
+p_id = input("Patient ID: ")
+p_disease = input("Disease: ")
+
+emp = Employee(e_name, e_age, e_id, e_dept)
+pat = Patient(p_name, p_age, p_id, p_disease)
+
+print()
+```
 ## Sample Output
+<img width="732" height="138" alt="image" src="https://github.com/user-attachments/assets/2c592727-78fb-433f-abdf-5e23fc19d952" />
+
+## Result
+Successfully wrote a Python program that uses **Hierarchical Inheritance** to input and display **Employee** and **Patient** details.
+
 
